@@ -32,12 +32,20 @@ If it does not then it adds it with frequency 1, else returns "word already exis
 console.log(dict.addWord("man"));
 ```
 
+```bash
+man added
+```
+
 #### WordSearch(w)
 Takes a string in arguments, and checks if the exact word exists in the object.
 If it exists, returns Found else not found.
 
 ```js
 console.log(dict.wordSearch("mango"));
+```
+
+```bash
+Found
 ```
 
 #### PrefixSuggestion(w, k)
@@ -47,6 +55,11 @@ Then sort the list based on freq values, if same then compare the words alphabat
 
 ```js
 console.log(dict.prefixSuggestion("man", 2));
+```
+
+```bash
+{ man: 1, mango: 2, mandate: 1, apple: 1, apply: 1 }
+[ 'mango', 'man' ]
 ```
 
 ### How to Run:
