@@ -66,6 +66,7 @@ class MyDictionary {
     // for top k elements
     let finalResult = [];
 
+    // or use splice()
     for (let i = 0; i < k && i < result.length; i++) {
         finalResult.push(result[i]);
     }
